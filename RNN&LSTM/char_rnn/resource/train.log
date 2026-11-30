@@ -1,0 +1,234 @@
+Device: mps
+Length of encoded text: 13950223 | Length of dictionary: 270
+CharRNN(
+  (lstm): LSTM(270, 512, num_layers=2, batch_first=True, dropout=0.5)
+  (dropout): Dropout(p=0.5, inplace=False)
+  (fc): Linear(in_features=512, out_features=270, bias=True)
+)
+Epoch 1/20 | Step 100 | Loss 3.5645 | Val 3.5326 | 19s  <- best, saved
+Epoch 1/20 | Step 200 | Loss 2.7436 | Val 2.7332 | 39s  <- best, saved
+Epoch 1/20 | Step 300 | Loss 2.4609 | Val 2.4649 | 58s  <- best, saved
+Epoch 1/20 | Step 400 | Loss 2.3303 | Val 2.3171 | 77s  <- best, saved
+Epoch 1/20 | Step 500 | Loss 2.1790 | Val 2.2069 | 97s  <- best, saved
+Epoch 1/20 | Step 600 | Loss 2.1514 | Val 2.1397 | 116s  <- best, saved
+Epoch 1/20 | Step 700 | Loss 2.1551 | Val 2.0956 | 135s  <- best, saved
+Epoch 1/20 | Step 800 | Loss 2.0646 | Val 2.0633 | 155s  <- best, saved
+Epoch 1/20 | Step 900 | Loss 2.0447 | Val 2.0379 | 174s  <- best, saved
+== Finished epoch 1, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 2/20 | Step 1000 | Loss 2.0222 | Val 2.0133 | 193s  <- best, saved
+Epoch 2/20 | Step 1100 | Loss 2.0094 | Val 1.9956 | 213s  <- best, saved
+Epoch 2/20 | Step 1200 | Loss 1.9845 | Val 1.9782 | 233s  <- best, saved
+Epoch 2/20 | Step 1300 | Loss 1.9802 | Val 1.9642 | 253s  <- best, saved
+Epoch 2/20 | Step 1400 | Loss 1.9656 | Val 1.9540 | 273s  <- best, saved
+Epoch 2/20 | Step 1500 | Loss 1.9076 | Val 1.9444 | 293s  <- best, saved
+Epoch 2/20 | Step 1600 | Loss 1.9210 | Val 1.9310 | 313s  <- best, saved
+Epoch 2/20 | Step 1700 | Loss 1.9007 | Val 1.9207 | 333s  <- best, saved
+Epoch 2/20 | Step 1800 | Loss 1.9216 | Val 1.9172 | 353s  <- best, saved
+Epoch 2/20 | Step 1900 | Loss 1.9413 | Val 1.9108 | 374s  <- best, saved
+== Finished epoch 2, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 3/20 | Step 2000 | Loss 1.9037 | Val 1.8987 | 394s  <- best, saved
+Epoch 3/20 | Step 2100 | Loss 1.8798 | Val 1.9056 | 414s
+Epoch 3/20 | Step 2200 | Loss 1.8789 | Val 1.8894 | 435s  <- best, saved
+Epoch 3/20 | Step 2300 | Loss 1.8764 | Val 1.8874 | 455s  <- best, saved
+Epoch 3/20 | Step 2400 | Loss 1.8437 | Val 1.8795 | 475s  <- best, saved
+Epoch 3/20 | Step 2500 | Loss 1.8421 | Val 1.8775 | 496s  <- best, saved
+Epoch 3/20 | Step 2600 | Loss 1.8234 | Val 1.8685 | 516s  <- best, saved
+Epoch 3/20 | Step 2700 | Loss 1.8178 | Val 1.8664 | 536s  <- best, saved
+Epoch 3/20 | Step 2800 | Loss 1.8285 | Val 1.8637 | 557s  <- best, saved
+Epoch 3/20 | Step 2900 | Loss 1.8474 | Val 1.8608 | 577s  <- best, saved
+== Finished epoch 3, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 4/20 | Step 3000 | Loss 1.8147 | Val 1.8503 | 597s  <- best, saved
+Epoch 4/20 | Step 3100 | Loss 1.8332 | Val 1.8580 | 618s
+Epoch 4/20 | Step 3200 | Loss 1.8090 | Val 1.8477 | 638s  <- best, saved
+Epoch 4/20 | Step 3300 | Loss 1.7927 | Val 1.8455 | 658s  <- best, saved
+Epoch 4/20 | Step 3400 | Loss 1.7767 | Val 1.8361 | 678s  <- best, saved
+Epoch 4/20 | Step 3500 | Loss 1.7993 | Val 1.8428 | 699s
+Epoch 4/20 | Step 3600 | Loss 1.7887 | Val 1.8298 | 719s  <- best, saved
+Epoch 4/20 | Step 3700 | Loss 1.7663 | Val 1.8266 | 739s  <- best, saved
+Epoch 4/20 | Step 3800 | Loss 1.8201 | Val 1.8418 | 760s
+Epoch 4/20 | Step 3900 | Loss 1.8032 | Val 1.8204 | 780s  <- best, saved
+== Finished epoch 4, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 5/20 | Step 4000 | Loss 1.7517 | Val 1.8169 | 800s  <- best, saved
+Epoch 5/20 | Step 4100 | Loss 1.7754 | Val 1.8184 | 821s
+Epoch 5/20 | Step 4200 | Loss 1.7719 | Val 1.8164 | 841s  <- best, saved
+Epoch 5/20 | Step 4300 | Loss 1.7547 | Val 1.8183 | 861s
+Epoch 5/20 | Step 4400 | Loss 1.7530 | Val 1.8611 | 882s
+Epoch 5/20 | Step 4500 | Loss 1.7500 | Val 1.8107 | 902s  <- best, saved
+Epoch 5/20 | Step 4600 | Loss 1.7478 | Val 1.8387 | 922s
+Epoch 5/20 | Step 4700 | Loss 1.7336 | Val 1.8307 | 942s
+Epoch 5/20 | Step 4800 | Loss 1.7405 | Val 1.8367 | 963s
+Epoch 5/20 | Step 4900 | Loss 1.7670 | Val 1.8356 | 983s
+== Finished epoch 5, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 6/20 | Step 5000 | Loss 1.7708 | Val 1.7987 | 1003s  <- best, saved
+Epoch 6/20 | Step 5100 | Loss 1.7596 | Val 1.8128 | 1024s
+Epoch 6/20 | Step 5200 | Loss 1.7578 | Val 1.7976 | 1044s  <- best, saved
+Epoch 6/20 | Step 5300 | Loss 1.7741 | Val 1.8300 | 1064s
+Epoch 6/20 | Step 5400 | Loss 1.7056 | Val 1.8193 | 1085s
+Epoch 6/20 | Step 5500 | Loss 1.7388 | Val 1.7978 | 1105s
+Epoch 6/20 | Step 5600 | Loss 1.7633 | Val 1.7960 | 1125s  <- best, saved
+Epoch 6/20 | Step 5700 | Loss 1.7304 | Val 1.8174 | 1145s
+Epoch 6/20 | Step 5800 | Loss 1.7192 | Val 1.8332 | 1166s
+== Finished epoch 6, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 7/20 | Step 5900 | Loss 1.7256 | Val 1.7803 | 1186s  <- best, saved
+Epoch 7/20 | Step 6000 | Loss 1.7448 | Val 1.7775 | 1206s  <- best, saved
+Epoch 7/20 | Step 6100 | Loss 1.7407 | Val 1.7742 | 1227s  <- best, saved
+Epoch 7/20 | Step 6200 | Loss 1.7279 | Val 1.7747 | 1247s
+Epoch 7/20 | Step 6300 | Loss 1.7385 | Val 1.7820 | 1267s
+Epoch 7/20 | Step 6400 | Loss 1.6843 | Val 1.7696 | 1288s  <- best, saved
+Epoch 7/20 | Step 6500 | Loss 1.7175 | Val 1.7678 | 1308s  <- best, saved
+Epoch 7/20 | Step 6600 | Loss 1.7077 | Val 1.8023 | 1328s
+Epoch 7/20 | Step 6700 | Loss 1.7059 | Val 1.7782 | 1348s
+Epoch 7/20 | Step 6800 | Loss 1.7471 | Val 1.7848 | 1369s
+== Finished epoch 7, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 8/20 | Step 6900 | Loss 1.7148 | Val 1.7618 | 1389s  <- best, saved
+Epoch 8/20 | Step 7000 | Loss 1.6816 | Val 1.7781 | 1409s
+Epoch 8/20 | Step 7100 | Loss 1.7168 | Val 1.7680 | 1430s
+Epoch 8/20 | Step 7200 | Loss 1.7092 | Val 1.7579 | 1450s  <- best, saved
+Epoch 8/20 | Step 7300 | Loss 1.6879 | Val 1.7567 | 1470s  <- best, saved
+Epoch 8/20 | Step 7400 | Loss 1.6731 | Val 1.7550 | 1491s  <- best, saved
+Epoch 8/20 | Step 7500 | Loss 1.6617 | Val 1.7569 | 1511s
+Epoch 8/20 | Step 7600 | Loss 1.6663 | Val 1.7674 | 1531s
+Epoch 8/20 | Step 7700 | Loss 1.6748 | Val 1.7559 | 1552s
+Epoch 8/20 | Step 7800 | Loss 1.7090 | Val 1.7497 | 1572s  <- best, saved
+== Finished epoch 8, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 9/20 | Step 7900 | Loss 1.6786 | Val 1.7463 | 1592s  <- best, saved
+Epoch 9/20 | Step 8000 | Loss 1.6902 | Val 1.7567 | 1613s
+Epoch 9/20 | Step 8100 | Loss 1.6818 | Val 1.7440 | 1633s  <- best, saved
+Epoch 9/20 | Step 8200 | Loss 1.6678 | Val 1.7506 | 1653s
+Epoch 9/20 | Step 8300 | Loss 1.6548 | Val 1.7816 | 1673s
+Epoch 9/20 | Step 8400 | Loss 1.6845 | Val 1.7436 | 1694s  <- best, saved
+Epoch 9/20 | Step 8500 | Loss 1.6787 | Val 1.7393 | 1714s  <- best, saved
+Epoch 9/20 | Step 8600 | Loss 1.6492 | Val 1.7397 | 1734s
+Epoch 9/20 | Step 8700 | Loss 1.6972 | Val 1.7684 | 1755s
+Epoch 9/20 | Step 8800 | Loss 1.6880 | Val 1.7436 | 1775s
+== Finished epoch 9, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 10/20 | Step 8900 | Loss 1.6439 | Val 1.7369 | 1795s  <- best, saved
+Epoch 10/20 | Step 9000 | Loss 1.6659 | Val 1.7374 | 1816s
+Epoch 10/20 | Step 9100 | Loss 1.6634 | Val 1.7351 | 1836s  <- best, saved
+Epoch 10/20 | Step 9200 | Loss 1.6567 | Val 1.7361 | 1856s
+Epoch 10/20 | Step 9300 | Loss 1.6535 | Val 1.7364 | 1877s
+Epoch 10/20 | Step 9400 | Loss 1.6491 | Val 1.7356 | 1897s
+Epoch 10/20 | Step 9500 | Loss 1.6499 | Val 1.7300 | 1917s  <- best, saved
+Epoch 10/20 | Step 9600 | Loss 1.6327 | Val 1.7428 | 1937s
+Epoch 10/20 | Step 9700 | Loss 1.6453 | Val 1.7406 | 1958s
+Epoch 10/20 | Step 9800 | Loss 1.6700 | Val 1.7288 | 1978s  <- best, saved
+== Finished epoch 10, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 11/20 | Step 9900 | Loss 1.6763 | Val 1.7282 | 1998s  <- best, saved
+Epoch 11/20 | Step 10000 | Loss 1.6568 | Val 1.7267 | 2019s  <- best, saved
+Epoch 11/20 | Step 10100 | Loss 1.6676 | Val 1.7273 | 2039s
+Epoch 11/20 | Step 10200 | Loss 1.6758 | Val 1.7250 | 2059s  <- best, saved
+Epoch 11/20 | Step 10300 | Loss 1.6208 | Val 1.7249 | 2080s  <- best, saved
+Epoch 11/20 | Step 10400 | Loss 1.6525 | Val 1.7398 | 2100s
+Epoch 11/20 | Step 10500 | Loss 1.6673 | Val 1.7256 | 2120s
+Epoch 11/20 | Step 10600 | Loss 1.6567 | Val 1.8396 | 2141s
+Epoch 11/20 | Step 10700 | Loss 1.6482 | Val 1.7213 | 2161s  <- best, saved
+== Finished epoch 11, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 12/20 | Step 10800 | Loss 1.7032 | Val 1.7740 | 2181s
+Epoch 12/20 | Step 10900 | Loss 1.6882 | Val 1.7280 | 2202s
+Epoch 12/20 | Step 11000 | Loss 1.6804 | Val 1.7236 | 2222s
+Epoch 12/20 | Step 11100 | Loss 1.6916 | Val 1.7373 | 2242s
+Epoch 12/20 | Step 11200 | Loss 1.6842 | Val 1.7341 | 2262s
+Epoch 12/20 | Step 11300 | Loss 1.6193 | Val 1.7231 | 2283s
+Epoch 12/20 | Step 11400 | Loss 1.6590 | Val 1.7213 | 2303s  <- best, saved
+Epoch 12/20 | Step 11500 | Loss 1.6671 | Val 1.7429 | 2323s
+Epoch 12/20 | Step 11600 | Loss 1.6537 | Val 1.7239 | 2344s
+Epoch 12/20 | Step 11700 | Loss 1.6913 | Val 1.7251 | 2364s
+== Finished epoch 12, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 13/20 | Step 11800 | Loss 1.6535 | Val 1.7182 | 2384s  <- best, saved
+Epoch 13/20 | Step 11900 | Loss 1.6236 | Val 1.7287 | 2404s
+Epoch 13/20 | Step 12000 | Loss 1.6539 | Val 1.7160 | 2425s  <- best, saved
+Epoch 13/20 | Step 12100 | Loss 1.6614 | Val 1.7179 | 2445s
+Epoch 13/20 | Step 12200 | Loss 1.6317 | Val 1.7170 | 2465s
+Epoch 13/20 | Step 12300 | Loss 1.6132 | Val 1.7124 | 2486s  <- best, saved
+Epoch 13/20 | Step 12400 | Loss 1.6109 | Val 1.7150 | 2506s
+Epoch 13/20 | Step 12500 | Loss 1.6137 | Val 1.7116 | 2526s  <- best, saved
+Epoch 13/20 | Step 12600 | Loss 1.6130 | Val 1.7188 | 2547s
+Epoch 13/20 | Step 12700 | Loss 1.6643 | Val 1.7108 | 2567s  <- best, saved
+== Finished epoch 13, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 14/20 | Step 12800 | Loss 1.6273 | Val 1.7137 | 2587s
+Epoch 14/20 | Step 12900 | Loss 1.6283 | Val 1.7190 | 2608s
+Epoch 14/20 | Step 13000 | Loss 1.6264 | Val 1.7149 | 2628s
+Epoch 14/20 | Step 13100 | Loss 1.6250 | Val 1.7102 | 2648s  <- best, saved
+Epoch 14/20 | Step 13200 | Loss 1.6059 | Val 1.7178 | 2668s
+Epoch 14/20 | Step 13300 | Loss 1.6308 | Val 1.7104 | 2689s
+Epoch 14/20 | Step 13400 | Loss 1.6306 | Val 1.7197 | 2709s
+Epoch 14/20 | Step 13500 | Loss 1.6038 | Val 1.7097 | 2729s  <- best, saved
+Epoch 14/20 | Step 13600 | Loss 1.6638 | Val 1.7143 | 2750s
+Epoch 14/20 | Step 13700 | Loss 1.6356 | Val 1.7052 | 2770s  <- best, saved
+== Finished epoch 14, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 15/20 | Step 13800 | Loss 1.6080 | Val 1.7022 | 2790s  <- best, saved
+Epoch 15/20 | Step 13900 | Loss 1.6947 | Val 1.7433 | 2811s
+Epoch 15/20 | Step 14000 | Loss 1.6321 | Val 1.7099 | 2831s
+Epoch 15/20 | Step 14100 | Loss 1.6191 | Val 1.7137 | 2851s
+Epoch 15/20 | Step 14200 | Loss 1.6266 | Val 1.7126 | 2871s
+Epoch 15/20 | Step 14300 | Loss 1.6169 | Val 1.7063 | 2892s
+Epoch 15/20 | Step 14400 | Loss 1.6084 | Val 1.7043 | 2912s
+Epoch 15/20 | Step 14500 | Loss 1.6048 | Val 1.7173 | 2932s
+Epoch 15/20 | Step 14600 | Loss 1.6118 | Val 1.7537 | 2953s
+Epoch 15/20 | Step 14700 | Loss 1.6423 | Val 1.6996 | 2973s  <- best, saved
+== Finished epoch 15, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 16/20 | Step 14800 | Loss 1.6441 | Val 1.7038 | 2993s
+Epoch 16/20 | Step 14900 | Loss 1.6282 | Val 1.7062 | 3013s
+Epoch 16/20 | Step 15000 | Loss 1.6251 | Val 1.7038 | 3034s
+Epoch 16/20 | Step 15100 | Loss 1.6426 | Val 1.7037 | 3054s
+Epoch 16/20 | Step 15200 | Loss 1.5946 | Val 1.7129 | 3074s
+Epoch 16/20 | Step 15300 | Loss 1.6184 | Val 1.7146 | 3095s
+Epoch 16/20 | Step 15400 | Loss 1.6352 | Val 1.7016 | 3115s
+Epoch 16/20 | Step 15500 | Loss 1.6157 | Val 1.7056 | 3135s
+Epoch 16/20 | Step 15600 | Loss 1.6221 | Val 1.7096 | 3155s
+== Finished epoch 16, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 17/20 | Step 15700 | Loss 1.5975 | Val 1.7125 | 3176s
+Epoch 17/20 | Step 15800 | Loss 1.6253 | Val 1.7013 | 3196s
+Epoch 17/20 | Step 15900 | Loss 1.6242 | Val 1.6978 | 3216s  <- best, saved
+Epoch 17/20 | Step 16000 | Loss 1.6162 | Val 1.6968 | 3237s  <- best, saved
+Epoch 17/20 | Step 16100 | Loss 1.6309 | Val 1.6982 | 3257s
+Epoch 17/20 | Step 16200 | Loss 1.5663 | Val 1.6980 | 3277s
+Epoch 17/20 | Step 16300 | Loss 1.6087 | Val 1.6950 | 3298s  <- best, saved
+Epoch 17/20 | Step 16400 | Loss 1.6134 | Val 1.6976 | 3318s
+Epoch 17/20 | Step 16500 | Loss 1.6087 | Val 1.6970 | 3338s
+Epoch 17/20 | Step 16600 | Loss 1.6485 | Val 1.7011 | 3358s
+== Finished epoch 17, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 18/20 | Step 16700 | Loss 1.6183 | Val 1.7050 | 3379s
+Epoch 18/20 | Step 16800 | Loss 1.5837 | Val 1.6980 | 3399s
+Epoch 18/20 | Step 16900 | Loss 1.6215 | Val 1.6951 | 3419s
+Epoch 18/20 | Step 17000 | Loss 1.6204 | Val 1.6953 | 3440s
+Epoch 18/20 | Step 17100 | Loss 1.5963 | Val 1.7019 | 3460s
+Epoch 18/20 | Step 17200 | Loss 1.5838 | Val 1.6981 | 3480s
+Epoch 18/20 | Step 17300 | Loss 1.5728 | Val 1.6917 | 3501s  <- best, saved
+Epoch 18/20 | Step 17400 | Loss 1.5771 | Val 1.7075 | 3521s
+Epoch 18/20 | Step 17500 | Loss 1.5812 | Val 1.7020 | 3541s
+Epoch 18/20 | Step 17600 | Loss 1.6380 | Val 1.6924 | 3561s
+== Finished epoch 18, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 19/20 | Step 17700 | Loss 1.5885 | Val 1.7155 | 3582s
+Epoch 19/20 | Step 17800 | Loss 1.5897 | Val 1.7751 | 3602s
+Epoch 19/20 | Step 17900 | Loss 1.5992 | Val 1.6920 | 3622s
+Epoch 19/20 | Step 18000 | Loss 1.5923 | Val 1.6927 | 3642s
+Epoch 19/20 | Step 18100 | Loss 1.5794 | Val 1.6918 | 3663s
+Epoch 19/20 | Step 18200 | Loss 1.5964 | Val 1.6911 | 3683s  <- best, saved
+Epoch 19/20 | Step 18300 | Loss 1.5963 | Val 1.6942 | 3703s
+Epoch 19/20 | Step 18400 | Loss 1.5765 | Val 1.6917 | 3724s
+Epoch 19/20 | Step 18500 | Loss 1.6180 | Val 1.6927 | 3744s
+Epoch 19/20 | Step 18600 | Loss 1.6139 | Val 1.6936 | 3764s
+== Finished epoch 19, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Epoch 20/20 | Step 18700 | Loss 1.5666 | Val 1.6845 | 3785s  <- best, saved
+Epoch 20/20 | Step 18800 | Loss 1.5847 | Val 1.6925 | 3805s
+Epoch 20/20 | Step 18900 | Loss 1.5845 | Val 1.6869 | 3825s
+Epoch 20/20 | Step 19000 | Loss 1.5718 | Val 1.6896 | 3845s
+Epoch 20/20 | Step 19100 | Loss 1.5856 | Val 1.6941 | 3866s
+Epoch 20/20 | Step 19200 | Loss 1.5728 | Val 1.6900 | 3886s
+Epoch 20/20 | Step 19300 | Loss 1.5668 | Val 1.6876 | 3906s
+Epoch 20/20 | Step 19400 | Loss 1.5664 | Val 1.6885 | 3927s
+Epoch 20/20 | Step 19500 | Loss 1.5705 | Val 1.6859 | 3947s
+Epoch 20/20 | Step 19600 | Loss 1.6033 | Val 1.6817 | 3967s  <- best, saved
+== Finished epoch 20, saved /Users/maixuanngoc/char_rnn/char_rnn_last.pt
+Best validation loss: 1.6817270142060738
+Device: mps
+Characters in text but not in dictionary: {'\t'}
+Length of encoded text: 9480906 | Length of dictionary: 270
+Resume from epoch 20, step 19600, best val 1.6817
+CharRNN(
+  (lstm): LSTM(270, 512, num_layers=2, batch_first=True, dropout=0.5)
+  (dropout): Dropout(p=0.5, inplace=False)
+  (fc): Linear(in_features=512, out_features=270, bias=True)
+)
+Best validation loss: 1.6817270142060738
